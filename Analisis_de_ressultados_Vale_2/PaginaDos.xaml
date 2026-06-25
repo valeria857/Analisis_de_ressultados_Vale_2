@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Analisis_de_ressultados_Vale_2.PaginaDos"
+             Title="PaginaDos">
+    <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+        <Label Text="Página 2" FontSize="22" HorizontalOptions="Center" />
+        <Button Text="Página 3" Clicked="OnIrAPaginaTresClicked" WidthRequest="200" BackgroundColor="#512BD4"/>
+        <Button Text="Regresar a Página 1" Clicked="OnVolverClicked" WidthRequest="200" BackgroundColor="Gray"/>
+    </VerticalStackLayout>
+</ContentPage>
